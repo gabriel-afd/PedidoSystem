@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68CA7255-61E8-F3E9-F565-9E021160EFB3}|PedidoSystem.Application\\PedidoSystem.Application.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.application\\commands\\criarpedidocommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68CA7255-61E8-F3E9-F565-9E021160EFB3}|PedidoSystem.Application\\PedidoSystem.Application.csproj|solutionrelative:pedidosystem.application\\commands\\criarpedidocommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.infrastructure\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|solutionrelative:pedidosystem.infrastructure\\repository\\pedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F94CA0-FBD0-3757-453A-D0BFEA7EDC61}|PedidoSystem.Domain\\PedidoSystem.Domain.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F94CA0-FBD0-3757-453A-D0BFEA7EDC61}|PedidoSystem.Domain\\PedidoSystem.Domain.csproj|solutionrelative:pedidosystem.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.infrastructure\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|solutionrelative:pedidosystem.infrastructure\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.infrastructure\\messaging\\pedidoconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|solutionrelative:pedidosystem.infrastructure\\messaging\\pedidoconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.infrastructure\\messaging\\rabbitmqsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|solutionrelative:pedidosystem.infrastructure\\messaging\\rabbitmqsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68CA7255-61E8-F3E9-F565-9E021160EFB3}|PedidoSystem.Application\\PedidoSystem.Application.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.application\\commands\\criarpedidocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68CA7255-61E8-F3E9-F565-9E021160EFB3}|PedidoSystem.Application\\PedidoSystem.Application.csproj|solutionrelative:pedidosystem.application\\commands\\criarpedidocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.infrastructure\\repository\\pedidoreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA46F940-051F-63E5-6F68-EF69DD93DF28}|PedidoSystem.Infrastructure\\PedidoSystem.Infrastructure.csproj|solutionrelative:pedidosystem.infrastructure\\repository\\pedidoreadrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1532615B-AB7B-30EA-3E5F-5470E9A1C769}|PedidoSystem.API\\PedidoSystem.API.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.api\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1532615B-AB7B-30EA-3E5F-5470E9A1C769}|PedidoSystem.API\\PedidoSystem.API.csproj|solutionrelative:pedidosystem.api\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92F94CA0-FBD0-3757-453A-D0BFEA7EDC61}|PedidoSystem.Domain\\PedidoSystem.Domain.csproj|f:\\rabbitmq\\pedidosystem\\pedidosystem.api\\pedidosystem.domain\\entities\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F94CA0-FBD0-3757-453A-D0BFEA7EDC61}|PedidoSystem.Domain\\PedidoSystem.Domain.csproj|solutionrelative:pedidosystem.domain\\entities\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidoRepository.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Repository\\PedidoRepository.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Infrastructure\\Repository\\PedidoRepository.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Repository\\PedidoRepository.cs",
+              "RelativeToolTip": "PedidoSystem.Infrastructure\\Repository\\PedidoRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:02:37.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RabbitMqSetup.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\RabbitMqSetup.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Infrastructure\\Messaging\\RabbitMqSetup.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\RabbitMqSetup.cs",
+              "RelativeToolTip": "PedidoSystem.Infrastructure\\Messaging\\RabbitMqSetup.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwFEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:16:21.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CriarPedidoCommandHandler.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Application\\Commands\\CriarPedidoCommandHandler.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Application\\Commands\\CriarPedidoCommandHandler.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Application\\Commands\\CriarPedidoCommandHandler.cs",
+              "RelativeToolTip": "PedidoSystem.Application\\Commands\\CriarPedidoCommandHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:59:44.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PedidoConsumer.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\PedidoConsumer.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Infrastructure\\Messaging\\PedidoConsumer.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\PedidoConsumer.cs",
+              "RelativeToolTip": "PedidoSystem.Infrastructure\\Messaging\\PedidoConsumer.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAwwFEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:22:05.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Domain\\Entities\\Pedido.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Domain\\Entities\\Pedido.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Domain\\Entities\\Pedido.cs",
+              "RelativeToolTip": "PedidoSystem.Domain\\Entities\\Pedido.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wCgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:26:27.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "PedidoSystem.Infrastructure\\Messaging\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:11:37.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.API\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.API\\Controllers\\PedidosController.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.API\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "PedidoSystem.API\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:07:23.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoReadRepository.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Repository\\PedidoReadRepository.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Infrastructure\\Repository\\PedidoReadRepository.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Infrastructure\\Repository\\PedidoReadRepository.cs",
+              "RelativeToolTip": "PedidoSystem.Infrastructure\\Repository\\PedidoReadRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:05:25.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PedidoItem.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Domain\\Entities\\PedidoItem.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Domain\\Entities\\PedidoItem.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Domain\\Entities\\PedidoItem.cs",
+              "RelativeToolTip": "PedidoSystem.Domain\\Entities\\PedidoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:38:25.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CriarPedidoCommand.cs",
+              "DocumentMoniker": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Application\\Commands\\CriarPedidoCommand.cs",
+              "RelativeDocumentMoniker": "PedidoSystem.Application\\Commands\\CriarPedidoCommand.cs",
+              "ToolTip": "F:\\RabbitMQ\\PedidoSystem\\PedidoSystem.API\\PedidoSystem.Application\\Commands\\CriarPedidoCommand.cs",
+              "RelativeToolTip": "PedidoSystem.Application\\Commands\\CriarPedidoCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T17:58:09.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

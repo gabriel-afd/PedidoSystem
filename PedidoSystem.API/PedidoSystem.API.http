@@ -1,0 +1,50 @@
+@PedidoSystem.API_HostAddress = http://localhost:5198
+
+### Criar pedido com sucesso
+POST {{PedidoSystem.API_HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteEmail": "cliente@teste.com",
+  "itens": [
+    {
+      "nomeProduto": "Mouse",
+      "quantidade": 2,
+      "precoUnitario": 80
+    }
+  ]
+}
+
+### Criar pedido que deve ir para DLQ por regra de valor
+POST {{PedidoSystem.API_HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteEmail": "cliente.valor-alto@teste.com",
+  "itens": [
+    {
+      "nomeProduto": "Notebook",
+      "quantidade": 2,
+      "precoUnitario": 6000
+    }
+  ]
+}
+
+### Criar pedido que deve ir para DLQ por regra de estoque
+POST {{PedidoSystem.API_HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteEmail": "cliente.sem-estoque@teste.com",
+  "itens": [
+    {
+      "nomeProduto": "SEM_ESTOQUE - Teclado",
+      "quantidade": 1,
+      "precoUnitario": 200
+    }
+  ]
+}
+
+### Buscar pedido por id
+GET {{PedidoSystem.API_HostAddress}}/api/pedidos/{{pedidoId}}
+Accept: application/json

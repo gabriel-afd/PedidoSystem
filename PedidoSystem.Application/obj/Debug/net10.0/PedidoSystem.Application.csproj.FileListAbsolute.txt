@@ -1,0 +1,15 @@
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.csproj.AssemblyReference.cache
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.AssemblyInfoInputs.cache
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.AssemblyInfo.cs
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.csproj.CoreCompileInputs.cache
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\bin\Debug\net10.0\PedidoSystem.Application.deps.json
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\bin\Debug\net10.0\PedidoSystem.Application.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\bin\Debug\net10.0\PedidoSystem.Application.pdb
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\bin\Debug\net10.0\PedidoSystem.Domain.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\bin\Debug\net10.0\PedidoSystem.Domain.pdb
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSy.8F5C379B.Up2Date
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\refint\PedidoSystem.Application.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\PedidoSystem.Application.pdb
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Application\obj\Debug\net10.0\ref\PedidoSystem.Application.dll

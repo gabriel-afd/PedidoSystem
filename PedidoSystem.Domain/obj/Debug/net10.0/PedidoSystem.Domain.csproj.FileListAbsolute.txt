@@ -1,0 +1,11 @@
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\bin\Debug\net10.0\PedidoSystem.Domain.deps.json
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\bin\Debug\net10.0\PedidoSystem.Domain.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\bin\Debug\net10.0\PedidoSystem.Domain.pdb
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.AssemblyInfoInputs.cache
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.AssemblyInfo.cs
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.csproj.CoreCompileInputs.cache
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\refint\PedidoSystem.Domain.dll
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\PedidoSystem.Domain.pdb
+F:\RabbitMQ\PedidoSystem\PedidoSystem.API\PedidoSystem.Domain\obj\Debug\net10.0\ref\PedidoSystem.Domain.dll

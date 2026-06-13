@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -name *.cs -type f)",
+      "Bash(dotnet build:*)"
+    ]
+  }
+}
